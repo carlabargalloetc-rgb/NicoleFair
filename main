@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Abaco Edit | April 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#f4f1eb;font-family:'Jost',Arial,sans-serif;color:#1a1a1a;-webkit-font-smoothing:antialiased;}
+a{text-decoration:none;color:inherit;}
+img{display:block;max-width:100%;border:0;}
+.wrap{max-width:640px;margin:0 auto;background:#f4f1eb;}
+.masthead{background:#001624;}
+.mast-top{padding:28px 44px 0;display:flex;justify-content:space-between;align-items:center;}
+.mast-brand{font-size:10px;font-weight:500;letter-spacing:.3em;color:#4a7a96;text-transform:uppercase;}
+.mast-issue{font-size:10px;font-weight:300;letter-spacing:.2em;color:#2e5060;text-transform:uppercase;}
+.mast-rule{width:100%;height:1px;background:rgba(90,143,168,.15);margin:20px 0 0;}
+.mast-center{padding:32px 44px 40px;text-align:center;}
+.mast-logo{width:160px;margin:0 auto 24px;opacity:.9;}
+.mast-pre{font-size:10px;font-weight:300;letter-spacing:.4em;color:#4a7a96;text-transform:uppercase;margin-bottom:12px;}
+.mast-title{font-family:'Playfair Display',Georgia,serif;font-size:56px;font-weight:400;color:#fff;line-height:.95;}
+.mast-title em{font-style:italic;color:#6ecfaf;}
+.mast-rule2{width:36px;height:1px;background:#6ecfaf;margin:22px auto 18px;}
+.mast-sub{font-size:11px;font-weight:300;letter-spacing:.2em;color:#3a6070;text-transform:uppercase;}
+.hero-wrap{position:relative;overflow:hidden;height:340px;}
+.hero-img{width:100%;height:100%;object-fit:cover;object-position:center 50%;display:block;}
+.hero-overlay{position:absolute;bottom:0;left:0;right:0;padding:36px 44px;background:linear-gradient(0deg,rgba(0,16,28,.88) 0%,rgba(0,16,28,.3) 60%,transparent 100%);}
+.hero-eyebrow{font-size:10px;font-weight:500;letter-spacing:.3em;color:#6ecfaf;text-transform:uppercase;margin-bottom:8px;}
+.hero-caption{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-style:italic;color:#fff;line-height:1.3;}
+.intro{padding:48px 44px 44px;background:#fff;}
+.eyebrow{font-size:10px;font-weight:500;letter-spacing:.3em;color:#6ecfaf;text-transform:uppercase;margin-bottom:16px;}
+.h1{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:400;color:#001624;line-height:1.15;margin-bottom:22px;}
+.h1 em{font-style:italic;}
+.body{font-size:15px;font-weight:300;line-height:1.8;color:#444;margin-bottom:16px;}
+.body:last-child{margin-bottom:0;}
+.body strong{font-weight:500;color:#222;}
+.sig-line{display:flex;align-items:center;gap:14px;margin-top:28px;padding-top:28px;border-top:1px solid #ece8e0;}
+.sig-dot{width:36px;height:36px;border-radius:50%;background:#001624;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',Georgia,serif;font-size:13px;color:#6ecfaf;font-style:italic;flex-shrink:0;}
+.sig-name{font-size:13px;font-weight:400;color:#001624;}
+.sig-title{font-size:11px;font-weight:300;color:#888;}
+.stats-wrap{padding:40px 44px;background:#001624;}
+.stats-grid{display:flex;border:1px solid rgba(110,207,175,.15);border-radius:2px;overflow:hidden;}
+.stat{flex:1;padding:28px 18px;border-right:1px solid rgba(110,207,175,.12);text-align:center;}
+.stat:last-child{border-right:none;}
+.stat-num{font-family:'Playfair Display',Georgia,serif;font-size:38px;font-weight:400;color:#fff;line-height:1;margin-bottom:6px;}
+.stat-label{font-size:10px;font-weight:300;letter-spacing:.2em;color:#4a7a96;text-transform:uppercase;line-height:1.4;margin-bottom:10px;}
+.stat-note{font-size:12px;font-weight:300;color:#3a5a6a;line-height:1.5;}
+.ground{padding:44px 44px;background:#f4f1eb;}
+.ground-inner{background:#fff;border-radius:2px;padding:36px;}
+.accent-bar{width:28px;height:2px;background:#6ecfaf;margin-bottom:18px;}
+.h2{font-family:'Playfair Display',Georgia,serif;font-size:26px;font-weight:400;color:#001624;line-height:1.2;margin-bottom:16px;}
+.h2 em{font-style:italic;}
+.listing-full{background:#fff;}
+.listing-hero{width:100%;height:320px;overflow:hidden;display:block;}
+.listing-hero img{width:100%;height:100%;object-fit:cover;}
+.photo-strip{display:flex;gap:3px;}
+.strip-item{flex:1;height:200px;overflow:hidden;}
+.strip-item img{width:100%;height:100%;object-fit:cover;}
+.listing-body{padding:36px 44px 40px;}
+.listing-badge{display:inline-block;font-size:9px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:#6ecfaf;border:1px solid rgba(110,207,175,.4);padding:5px 12px;border-radius:2px;margin-bottom:18px;}
+.listing-title{font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:400;color:#001624;line-height:1.15;margin-bottom:5px;}
+.listing-title em{font-style:italic;}
+.listing-loc{font-size:11px;font-weight:300;letter-spacing:.15em;color:#999;text-transform:uppercase;margin-bottom:20px;}
+.listing-price{font-family:'Playfair Display',Georgia,serif;font-size:24px;color:#001624;margin-bottom:20px;}
+.listing-specs{display:flex;gap:0;margin-bottom:22px;}
+.spec{flex:1;padding-right:16px;border-right:1px solid #ece8e0;margin-right:16px;}
+.spec:last-child{border-right:none;padding-right:0;margin-right:0;}
+.spec-label{font-size:10px;font-weight:500;letter-spacing:.2em;color:#bbb;text-transform:uppercase;margin-bottom:4px;}
+.spec-val{font-size:14px;font-weight:400;color:#001624;}
+.listing-desc{font-size:14px;font-weight:300;line-height:1.78;color:#555;margin-bottom:24px;}
+.btn{display:inline-block;font-size:10px;font-weight:500;letter-spacing:.25em;text-transform:uppercase;color:#001624;border:1px solid #001624;padding:13px 28px;border-radius:2px;}
+.divider-navy{height:3px;background:#001624;}
+.divider-teal{height:3px;background:#6ecfaf;}
+.pullquote{padding:52px 44px;background:#f4f1eb;text-align:center;}
+.pq-mark{font-family:'Playfair Display',Georgia,serif;font-size:88px;line-height:.4;color:#c8c0b0;display:block;margin-bottom:24px;}
+.pq-text{font-family:'Playfair Display',Georgia,serif;font-size:25px;font-style:italic;color:#001624;line-height:1.45;max-width:460px;margin:0 auto 18px;}
+.pq-by{font-size:10px;font-weight:400;letter-spacing:.25em;color:#aaa;text-transform:uppercase;}
+.editorial{padding:48px 44px;background:#001624;}
+.editorial .eyebrow{color:#6ecfaf;}
+.editorial .h2{color:#fff;margin-bottom:18px;}
+.editorial .body{color:#6a8fa0;}
+.editorial .body strong{color:#a8ccd8;}
+.edit-photo{width:100%;height:260px;overflow:hidden;margin:28px 0;border-radius:2px;}
+.edit-photo img{width:100%;height:100%;object-fit:cover;}
+.club-section{background:#f4f1eb;padding:44px 44px;}
+.club-inner{background:#fff;border-radius:2px;overflow:hidden;}
+.club-photo{width:100%;height:240px;overflow:hidden;}
+.club-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%;}
+.club-body{padding:28px 30px 32px;}
+.intel{padding:48px 44px;background:#fff;}
+.intel-item{padding:22px 0;border-bottom:1px solid #ece8e0;}
+.intel-item:first-child{padding-top:0;}
+.intel-item:last-child{border-bottom:none;padding-bottom:0;}
+.intel-tag{font-size:10px;font-weight:500;letter-spacing:.25em;color:#6ecfaf;text-transform:uppercase;margin-bottom:8px;}
+.intel-title{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:400;color:#001624;margin-bottom:8px;line-height:1.3;}
+.intel-title em{font-style:italic;}
+.intel-body{font-size:14px;font-weight:300;line-height:1.7;color:#555;}
+.closing{padding:48px 44px 40px;background:#f4f1eb;text-align:center;}
+.closing-rule{width:36px;height:1px;background:#c8c0b0;margin:0 auto 28px;}
+.closing-name{font-family:'Playfair Display',Georgia,serif;font-size:28px;font-style:italic;color:#001624;margin-bottom:6px;}
+.closing-title{font-size:11px;font-weight:300;letter-spacing:.2em;color:#888;text-transform:uppercase;margin-bottom:22px;}
+.closing-contact{font-size:14px;font-weight:300;color:#555;line-height:2.1;}
+.closing-contact a{color:#001624;font-weight:400;}
+.footer{background:#000f1a;padding:30px 44px;text-align:center;}
+.footer-logo{width:120px;margin:0 auto 18px;opacity:.7;}
+.footer-links{margin-bottom:16px;}
+.footer-links a{font-size:10px;font-weight:300;letter-spacing:.2em;color:#2e5060;text-transform:uppercase;margin:0 10px;}
+.footer-legal{font-size:10px;font-weight:300;color:#1e3540;line-height:1.8;}
+.footer-legal a{color:#2e5060;}
+@media(max-width:600px){
+  .mast-top,.mast-center,.intro,.stats-wrap,.ground,.listing-body,.editorial,.pullquote,.intel,.closing,.footer,.club-section,.club-body{padding-left:24px;padding-right:24px;}
+  .ground-inner{padding:24px 20px;}
+  .mast-title{font-size:40px;}
+  .h1{font-size:28px;}
+  .photo-strip{flex-direction:column;}
+  .strip-item{height:180px;}
+  .listing-specs{flex-wrap:wrap;gap:12px;}
+  .spec{border-right:none;flex:none;width:45%;padding-right:0;margin-right:0;}
+  .stats-grid{flex-direction:column;}
+  .stat{border-right:none;border-bottom:1px solid rgba(110,207,175,.12);}
+  .stat:last-child{border-bottom:none;}
+  .listing-hero{height:220px;}
+  .hero-wrap{height:260px;}
+  .edit-photo{height:200px;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="masthead">
+  <div class="mast-top">
+    <div class="mast-brand">Move To The Abacos</div>
+    <div class="mast-issue">Vol. 1 &nbsp;·&nbsp; April 2026</div>
+  </div>
+  <div class="mast-rule"></div>
+  <div class="mast-center">
+    <img class="mast-logo" src="https://mcusercontent.com/5d1bced7629fecb20beb748cb/images/d9e9ebf0-e8c9-5583-5f48-e419548ac2ad.png" alt="MAISON | Move To The Abacos" />
+    <div class="mast-pre">The Newsletter</div>
+    <div class="mast-title">The Abaco <em>Edit</em></div>
+    <div class="mast-rule2"></div>
+    <div class="mast-sub">By Nicole Fair &nbsp;·&nbsp; Treasure Cay &amp; Beyond</div>
+  </div>
+</div>
+
+<div class="hero-wrap">
+  <img class="hero-img" src="https://mcusercontent.com/5d1bced7629fecb20beb748cb/_compresseds/4251bc3f-bd50-5b69-a28d-817138bb0954.jpg" alt="Sea of Abaco sunset" />
+  <div class="hero-overlay">
+    <div class="hero-eyebrow">Featured Property</div>
+    <div class="hero-caption"><em>Villa Blanca</em> — Treasure Cay, Abaco<br>$2,995,000</div>
+  </div>
+</div>
+
+<div class="intro">
+  <div class="eyebrow">From Nicole</div>
+  <div class="h1">April on <em>the water</em></div>
+  <p class="body">There's a particular quality to Abaco in April. The fishing tournaments are back, the teal has deepened in the Sea of Abaco, and I'm getting more calls than I have all year — mostly from people who visited once, loved it, and spent the winter convincing themselves it was time.</p>
+  <p class="body">I'm watching inventory closely. Waterfront in the $1.5M–$4M range is moving with real urgency, and for the first time in a while I'm talking to sellers who are genuinely surprised by what the market will bear. If you're on either side of that conversation, the numbers below are worth your attention.</p>
+  <p class="body">As always — if you have a question about a specific property or want my honest read on something, just reply to this. I read every one.</p>
+  <div class="sig-line">
+    <div style="width:44px;height:44px;border-radius:80%;overflow:hidden;flex-shrink:0;"><img src="https://mcusercontent.com/5d1bced7629fecb20beb748cb/images/3dbce105-6616-df59-57db-675e207655d3.png" alt="Nicole Fair" style="width:100%;height:200%;object-fit:cover;object-position:center top;" /></div>
+    <div>
+      <div class="sig-name">Nicole Fair</div>
+      <div class="sig-title">Real Estate Broker · Move To The Abacos</div>
+    </div>
+  </div>
+</div>
+
+<div class="stats-wrap">
+  <div class="eyebrow" style="margin-bottom:22px;">Abaco Market Pulse · April 2026</div>
+  <div class="stats-grid">
+    <div class="stat">
+      <div class="stat-num" style="color:#6ecfaf;">74</div>
+      <div class="stat-label">Active Waterfront Listings<br>$1M – $1.5M</div>
+      <div class="stat-note">Last year (1 Jan to 31 Dec 2025) 68 listings.</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">$2,100,000</div>
+      <div class="stat-label">Average<br>Sales Price</div>
+      <div class="stat-note">April 2025 to April 2026 for single family homes on the waterfront</div>
+    </div>
+  </div>
+</div>
+
+<div class="ground">
+  <div class="ground-inner">
+    <div class="accent-bar"></div>
+    <div class="eyebrow">What I'm seeing on the ground</div>
+    <div class="h2">The buyer profile<br><em>has shifted</em></div>
+    <p class="body">The two groups I'm seeing most right now: repeat vacationers who've been coming to Abaco for years and have finally decided to stop renting and start owning, and younger families with generational ties to these islands who are ready to put down roots of their own. Both know exactly what they want. The conversation has changed.</p>
+    <p class="body">These buyers know what they want. They're not being sold on Abaco — they're sold. What they need is someone who knows the inventory, the developers, the land restrictions, and which communities suit which types of people. That's where I spend most of my time.</p>
+    <p class="body"><strong>What's moving:</strong> Beachfront and canal front properties in the $1M–$3M range are seeing the most activity. Vacant land with boat access continues to attract buyers who want to build. At the upper end, anything with a deep-water dock is drawing serious attention.</p>
+  </div>
+</div>
+
+<div class="divider-navy"></div>
+<div class="listing-full">
+  <div class="listing-hero" style="height:600px;"><a href="https://maisonbahamas.com/properties/villa-blanca"><img src="https://mcusercontent.com/5d1bced7629fecb20beb748cb/images/3b22bee3-cf72-2af2-494d-4e7ef8bd00a8.png" alt="Villa Blanca living room" /></div>
+  </div>
+  <div class="listing-body">
+    <div class="listing-badge">Featured Listing</div>
+    <div class="listing-title"><em>Villa Blanca</em></div>
+    <div class="listing-loc">Treasure Cay, Abaco · The Bahamas</div>
+    <div class="listing-price">$2,995,000</div>
+    <div class="listing-specs">
+      <div class="spec"><div class="spec-label">Type</div><div class="spec-val">Waterfront Villa</div></div>
+      <div class="spec"><div class="spec-label">Style</div><div class="spec-val">Coastal Modern</div></div>
+      <div class="spec"><div class="spec-label">Location</div><div class="spec-val">Treasure Cay</div></div>
+    </div>
+    <p class="listing-desc">This is the kind of property that doesn't need a long description. Villa Blanca sits where it should — right on the water, with interiors that are clean and considered, a terrace that frames the sea perfectly, and that quality of light in the late afternoon you simply can't replicate. I've shown it several times this month. Call me before someone else does.</p>
+    <a href="https://maisonbahamas.com/properties/villa-blanca" class="btn">View property &rarr;</a>
+  </div>
+</div>
+
+<div class="pullquote">
+  <span class="pq-mark">&ldquo;</span>
+  <div class="pq-text">Abaco isn't a compromise. It's where people come when they're done compromising.</div>
+  <div class="pq-by">Nicole Fair · Move To The Abacos</div>
+</div>
+
+<div class="divider-navy"></div>
+<div class="listing-full">
+  <div class="listing-hero" style="height:280px;"><a href="https://maisonbahamas.com/properties/porpoise-point-on-sea-of-abaco"><img src="https://mcusercontent.com/5d1bced7629fecb20beb748cb/images/65e3c861-5ef8-cd4e-b826-9f205f8921c9.png" alt="Porpoise Point aerial" style="object-position:center 30%;" /></a></div>
+  
+  <div class="listing-body">
+    <div class="listing-badge">On The Market</div>
+    <div class="listing-title"><em>Porpoise Point</em> on Sea of Abaco</div>
+    <div class="listing-loc">Treasure Cay, Abaco · The Bahamas</div>
+    <div class="listing-price">$2,900,000</div>
+    <div class="listing-specs">
+      <div class="spec"><div class="spec-label">Setting</div><div class="spec-val">Sea of Abaco</div></div>
+      <div class="spec"><div class="spec-label">Access</div><div class="spec-val">Private Dock</div></div>
+      <div class="spec"><div class="spec-label">Type</div><div class="spec-val">Waterfront</div></div>
+    </div>
+    <p class="listing-desc">Named for good reason. Porpoise Point sits directly on the Sea of Abaco with the kind of exposure serious boaters and sunset-watchers equally appreciate. This is a rare opportunity to own one of the most beautifully positioned properties on Abaco's western coastline — the kind of address that stays in families for a long time.</p>
+    <a href="https://maisonbahamas.com/properties/porpoise-point-on-sea-of-abaco" class="btn">View property &rarr;</a>
+  </div>
+</div>
+
+<div class="editorial">
+  <div class="eyebrow">April in Abaco</div>
+  <div class="h2">Tournament <em>season is back</em></div>
+  <p class="body">April brings a different energy to the islands. The Abaco Beach Invitational runs April 15–18, followed by The Shootout at Abaco Beach Resort &amp; Marina — sixty of the world's most elite sportfishing boats converging on Marsh Harbour for one of the great events in Bahamian life. Marlin, wahoo, mahimahi, and the kind of dockside energy that captures everything the Abacos are about.</p>
+  <div class="edit-photo">
+    <img src="https://mcusercontent.com/5d1bced7629fecb20beb748cb/images/d1d992e7-7683-dadc-1350-212cc0c9d384.png" alt="Abaco marina" />
+  </div>
+  <p class="body"><strong>For buyers who've been on the fence:</strong> come in April. Spend a weekend on the water. See what this place feels like when it's fully alive. One weekend here usually answers the question. I'll always make time to show you around.</p>
+</div>
+
+<div class="club-section">
+  <div class="eyebrow" style="margin-bottom:18px;">In the News</div>
+  <div class="club-inner">
+    <div class="club-photo">
+      <img src="https://mcusercontent.com/5d1bced7629fecb20beb748cb/images/857bacc2-93c5-e5b2-6848-e8cd06699fd1.png" alt="The Abaco Club" />
+    </div>
+    <div class="club-body">
+      <div class="eyebrow">Development</div>
+      <div class="h2" style="font-size:22px;margin-bottom:14px;">The $350M evolution of<br><em>The Abaco Club</em></div>
+      <p class="body" style="font-size:14px;">The transformation of The Abaco Club into a 500-acre multigenerational private retreat is one of the most significant development stories in the Bahamas right now. For landowners and buyers anywhere near that corridor, this kind of institutional investment lifts the entire neighborhood — and signals clearly where serious money believes this market is headed.</p>
+    </div>
+  </div>
+</div>
+
+
+<div style="background:#fff;border-top:1px solid #ece8e0;">
+  <div style="display:flex;gap:3px;">
+    <div style="flex:1;overflow:hidden;height:320px;">
+      <img src="https://mcusercontent.com/5d1bced7629fecb20beb748cb/images/64ac9411-9836-62fb-b9fc-cbbabec8ef8b.png" alt="Islands of Capital — The Moore, Miami, April 2026" style="width:100%;height:100%;object-fit:cover;" />
+    </div>
+  </div>
+  <div style="padding:36px 44px 40px;background:#fff;">
+    <div class="eyebrow">April 2 · The Moore, Miami</div>
+    <div class="h2" style="margin-bottom:16px;">Islands of Capital —<br><em>A Private Discovery Evening</em></div>
+    <p class="body">On April 2nd, Nicole took the stage at The Moore in Miami for Islands of Capital, an exclusive evening gathering top Miami brokers, developers, and investors for a private presentation on the Abaco real estate market. Nicole walked the room through why Abaco specifically — not just the Bahamas — is attracting a new calibre of buyer, and what serious investors are paying attention to right now.</p>
+    <p class="body">If you missed it and want the takeaways, reply to this email. The conversation that followed was worth having.</p>
+  </div>
+</div>
+<div class="divider-teal"></div>
+<div class="listing-full" style="background:#fff;">
+  <div class="listing-hero" style="height:500px;"><a href="https://maisonbahamas.com/properties/10-the-cottages"><img src="https://mcusercontent.com/5d1bced7629fecb20beb748cb/images/dcb8d050-7454-c8f8-9217-1179a3886f70.png" alt="The Cottages interior" /></div>
+  </div>
+  <div class="listing-body">
+    <div class="listing-badge">On The Market</div>
+    <div class="listing-title">#10 <em>The Cottages</em></div>
+    <div class="listing-loc">Treasure Cay, Abaco · The Bahamas</div>
+    <div class="listing-price">$2,500,000</div>
+    <div class="listing-specs">
+      <div class="spec"><div class="spec-label">Community</div><div class="spec-val">The Cottages</div></div>
+      <div class="spec"><div class="spec-label">Condition</div><div class="spec-val">Turnkey</div></div>
+      <div class="spec"><div class="spec-label">View</div><div class="spec-val">Ocean Front</div></div>
+    </div>
+    <p class="listing-desc">Unit 10 at The Cottages is one of the more charming and genuinely liveable offerings in Treasure Cay. The wraparound porch with ocean views, the warm open-plan interior, the tropical landscaping — it delivers the full Abaco experience without the complexity of a larger estate. Perfect for buyers who want something turnkey, beautiful, and manageable.</p>
+    <a href="https://maisonbahamas.com/properties/10-the-cottages" class="btn">View property &rarr;</a>
+  </div>
+</div>
+
+<div class="intel">
+  <div class="eyebrow" style="margin-bottom:6px;">What I'm watching</div>
+  <div class="h1" style="font-size:26px;margin-bottom:26px;padding-bottom:24px;border-bottom:1px solid #ece8e0;">Three things<br><em>worth knowing right now</em></div>
+  <div class="intel-item">
+    <div class="intel-tag">Buyer Trend</div>
+    <div class="intel-title">Palm Beach buyers<br><em>looking south</em></div>
+    <p class="intel-body">There's a growing pattern I've been tracking: Palm Beach and South Florida residents seeking somewhere quieter, more private, more genuine — beyond even the most prestigious addresses. The Bahamas keeps coming up. It's a 35-minute flight and a completely different world.</p>
+  </div>
+  <div class="intel-item">
+    <div class="intel-tag">Off Market</div>
+    <div class="intel-title">Two properties<br><em>not yet listed</em></div>
+    <p class="intel-body">I currently have access to two properties not publicly listed — one beachfront in Treasure Cay, one canal front in Hope Town. If your search is active, reply to this email and I'll share the details privately.</p>
+  </div>
+  <div class="intel-item">
+    <div class="intel-tag">Seller Intelligence</div>
+    <div class="intel-title">Sellers are getting<br><em>surprised by offers</em></div>
+    <p class="intel-body">For the first time in a while I'm having conversations with sellers who are genuinely caught off guard by what the market is willing to pay. If you've been considering listing, the window right now is better than most people realize. Let's talk before it closes.</p>
+  </div>
+</div>
+
+<div class="closing">
+  <div style="width:100%;overflow:hidden;margin-bottom:0;">
+    <img src="https://mcusercontent.com/5d1bced7629fecb20beb748cb/images/3dbce105-6616-df59-57db-675e207655d3.png" alt="Nicole Fair" style="width:100%;height:100%;object-fit:cover;object-position:center top;" />
+  </div>
+  <div style="height:80px;"></div>
+  <div class="closing-rule"></div>
+  <div class="closing-name">Nicole Fair</div>
+  <div class="closing-title">Real Estate Broker · Move To The Abacos</div>
+  <div class="closing-contact">
+    <a href="tel:2424242513">242.424.2513</a>&nbsp; &middot; &nbsp;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="0c62656f6360694c616d657f63626e6d646d616d7f226f6361">[email&#160;protected]</a><br>
+    <a href="https://www.movetotheabacos.com">www.MoveToTheAbacos.com</a><br>
+    Treasure Cay, Abaco &middot; Nassau, The Bahamas
+  </div>
+</div>
+
+<div class="footer">
+  <img class="footer-logo" src="https://mcusercontent.com/5d1bced7629fecb20beb748cb/images/d9e9ebf0-e8c9-5583-5f48-e419548ac2ad.png" alt="Move To The Abacos" />
+  <div class="footer-links">
+    <a href="https://www.movetotheabacos.com">Website</a>
+    <a href="https://maisonbahamas.com/propertie
